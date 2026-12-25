@@ -39,4 +39,4 @@ Full renders can take minutes per part. Validators write to a fresh temporary di
 - Approval of a brief before any CAD is written. Every brief says so.
 - Measurements of real hardware, and any print or fit test.
 - Whether to commit exports, which licence applies, and whether an unbuilt brief is still wanted.
-- Merging a pull request that adds or changes a model. There is no branch protection or required check, so nothing else stops an unreviewed design reaching `main`.
+- Merging a pull request that adds or changes a model. The owner reviews the design first; an agent does not merge these.
