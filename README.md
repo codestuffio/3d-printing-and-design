@@ -119,4 +119,4 @@ Then in a `.scad` file: `include <BOSL2/std.scad>` (with `-I libraries` passed t
 
 ## License
 
-The [LICENSE](LICENSE) file is Apache-2.0. Whether the designs should carry a different licence, such as a Creative Commons one, is an open question for the owner ([#34](https://github.com/codestuffio/3d-printing-and-design/issues/34)).
+The licence for this repo is not yet chosen. The [LICENSE](LICENSE) file is the stock Apache-2.0 text added when the repo was created; the owner has not confirmed it for the designs or the scripts. The decision is tracked in [#34](https://github.com/codestuffio/3d-printing-and-design/issues/34).
