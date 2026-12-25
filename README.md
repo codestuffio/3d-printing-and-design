@@ -2,7 +2,7 @@
 
 Parametric OpenSCAD models for 3D printing, with print notes and scripts that check the rendered meshes. The models are practical parts for one person's garden, RC planes, 10-inch home-lab rack and desk. It is a personal collection: dimensions fit the owner's hardware, and most projects say which values to measure and change before printing your own.
 
-Direction, backlog and open decisions are in [docs/ROADMAP.md](docs/ROADMAP.md). Agent conventions are in [AGENTS.md](AGENTS.md).
+Direction, backlog and open decisions are in [docs/ROADMAP.md](docs/ROADMAP.md). Open work is tracked in [issues](https://github.com/codestuffio/3d-printing-and-design/issues) and on the [roadmap project board](https://github.com/orgs/codestuffio/projects/34) (visible to org members). Agent conventions are in [AGENTS.md](AGENTS.md).
 
 ## Status (2026-12-25)
 
