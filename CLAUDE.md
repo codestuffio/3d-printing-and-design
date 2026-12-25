@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Repo for OpenSCAD source and 3D-print exports. See [README.md](README.md) for layout.
+Repo for OpenSCAD source and 3D-print exports. See [README.md](README.md) for layout and commands, [AGENTS.md](AGENTS.md) for the full agent conventions and what needs the owner, and [docs/ROADMAP.md](docs/ROADMAP.md) for goals and the backlog.
 
 ## Conventions
 
