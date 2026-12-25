@@ -102,6 +102,6 @@ The repo had no issues before 2026-12-25, so no issue was stale. The open pull r
 2. Which unbuilt briefs are rejected and which are still wanted? Marking each one lets an agent pick up the wanted ones.
 3. Commit print-ready STLs and zips, or not? CLAUDE.md and `.gitignore` say no, yet the two desk headphone hook projects commit bundles under `exports/` and four older projects keep STLs beside the source. See [#31](https://github.com/codestuffio/3d-printing-and-design/issues/31).
 4. Which designs have been printed and fit-tested? No README records it. See [#33](https://github.com/codestuffio/3d-printing-and-design/issues/33).
-5. What licence should the designs carry? LICENSE is Apache-2.0, a software licence; the README previously suggested CC-BY-SA. See [#34](https://github.com/codestuffio/3d-printing-and-design/issues/34).
+5. What licence should the designs carry? Not yet chosen. LICENSE is the stock Apache-2.0 text from when the repo was created, a software licence; the README previously suggested CC-BY-SA. See [#34](https://github.com/codestuffio/3d-printing-and-design/issues/34).
 6. Should this public repo carry agent memory configuration? It was left out of this review's changes pending that decision.
 7. Is `projects/magnet-plate-holder.zip` still needed? It duplicates the folder beside it and contains macOS metadata entries.
